@@ -1,5 +1,7 @@
 # NetSentry-IDS
 
+[![CI](https://github.com/Kaazmo7/netsentry-ids/actions/workflows/ci.yml/badge.svg)](https://github.com/Kaazmo7/netsentry-ids/actions/workflows/ci.yml)
+
 A network intrusion detection engine that combines a custom Snort-style signature
 language with four stateful anomaly detectors, over both offline packet
 captures and live interfaces. Every finding is tagged with a [MITRE
